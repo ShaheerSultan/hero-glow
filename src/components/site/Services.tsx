@@ -66,7 +66,7 @@ export function Services() {
         <span className="text-sm text-white/50">02</span>
       </motion.header>
 
-      <div className="flex-1 flex flex-col justify-center px-6 md:px-12 py-16">
+      <div className="relative z-10 flex-1 flex flex-col justify-center px-6 md:px-12 py-16">
         <div className="max-w-6xl mx-auto w-full">
           <motion.h2
             className="font-serif font-medium text-4xl md:text-5xl lg:text-7xl text-center mb-16 tracking-tight text-white"

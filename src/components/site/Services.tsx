@@ -77,7 +77,10 @@ export function Services() {
 
           <motion.div
             className="grid md:grid-cols-2 gap-6 lg:gap-8"
-            variants={childVariants}
+            variants={{
+              hidden: {},
+              visible: { transition: { staggerChildren: 0.1, delayChildren: 0.1 } },
+            }}
           >
             {[
               {
@@ -94,6 +97,10 @@ export function Services() {
               <motion.div
                 key={title}
                 className="group relative overflow-hidden rounded-[32px] border border-white/10 bg-white/[0.03] backdrop-blur-2xl p-8 lg:p-10 text-center transition-all duration-700 hover:border-white/30 hover:shadow-[inset_0_0_80px_rgba(29,78,216,0.18),0_0_60px_rgba(29,78,216,0.10)]"
+                variants={{
+                  hidden: { opacity: 0, y: 40 },
+                  visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: luxuryEase } },
+                }}
                 whileHover={{ y: -8, transition: { duration: 0.4, ease: luxuryEase } }}
               >
                 <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none">
@@ -101,7 +108,7 @@ export function Services() {
                 </div>
                 <div className="absolute inset-[1px] rounded-[31px] bg-gradient-to-b from-white/[0.05] to-transparent pointer-events-none" />
                 <div className="relative flex flex-col items-center">
-                  <div className="w-14 h-14 rounded-full bg-blue-500/10 border border-blue-500/30 flex items-center justify-center mb-6 transition-transform group-hover:scale-110 shadow-[0_0_30px_rgba(59,130,246,0.25)]">
+                  <div className="w-14 h-14 rounded-full bg-blue-500/10 border border-blue-500/30 flex items-center justify-center mb-6 transition-all duration-500 group-hover:scale-105 group-hover:bg-blue-500/20 shadow-[0_0_30px_rgba(59,130,246,0.25)] group-hover:shadow-[0_0_45px_rgba(59,130,246,0.45)]">
                     <Icon className="w-6 h-6 text-blue-400" />
                   </div>
                   <h3 className="font-serif text-2xl lg:text-3xl mb-4 text-white">{title}</h3>

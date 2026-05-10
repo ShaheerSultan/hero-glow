@@ -70,19 +70,27 @@ export function Features() {
       />
 
       <div className="pointer-events-none absolute left-1/2 top-1/2 z-20 -translate-x-1/2 -translate-y-1/2">
-        <div
-          className="absolute left-1/2 top-1/2 w-px h-[600px] -translate-x-1/2 -translate-y-1/2"
+        <motion.div
+          className="absolute left-1/2 top-1/2 w-px h-[600px] -translate-x-1/2 -translate-y-1/2 origin-center"
           style={{
             background:
               "linear-gradient(to bottom, transparent 0%, rgba(148,196,255,0.15) 15%, rgba(148,196,255,0.55) 40%, white 50%, rgba(148,196,255,0.55) 60%, rgba(148,196,255,0.15) 85%, transparent 100%)",
           }}
+          initial={{ scaleY: 0, opacity: 0 }}
+          whileInView={{ scaleY: 1, opacity: 1 }}
+          viewport={{ once: true, margin: "-15% 0px -15% 0px" }}
+          transition={{ duration: 1.4, ease: luxuryEase, delay: 0.2 }}
         />
-        <div
-          className="absolute left-1/2 top-1/2 h-px w-[900px] -translate-x-1/2 -translate-y-1/2"
+        <motion.div
+          className="absolute left-1/2 top-1/2 h-px w-[900px] -translate-x-1/2 -translate-y-1/2 origin-center"
           style={{
             background:
               "linear-gradient(to right, transparent 0%, rgba(148,196,255,0.15) 15%, rgba(148,196,255,0.55) 40%, white 50%, rgba(148,196,255,0.55) 60%, rgba(148,196,255,0.15) 85%, transparent 100%)",
           }}
+          initial={{ scaleX: 0, opacity: 0 }}
+          whileInView={{ scaleX: 1, opacity: 1 }}
+          viewport={{ once: true, margin: "-15% 0px -15% 0px" }}
+          transition={{ duration: 1.4, ease: luxuryEase, delay: 0.2 }}
         />
       </div>
 

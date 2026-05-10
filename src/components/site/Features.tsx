@@ -128,9 +128,27 @@ export function Features() {
         <span className="text-sm text-white/50">03</span>
       </motion.header>
 
-      <div className="relative z-40 flex items-center px-6 md:px-12 lg:px-20 py-24">
+      {/* Mobile-only background star */}
+      <div className="md:hidden pointer-events-none absolute inset-0 z-0 overflow-hidden flex items-center justify-center">
+        <div
+          className="absolute w-[600px] h-[600px] rounded-full"
+          style={{
+            background:
+              "radial-gradient(circle, rgba(59,130,246,0.18) 0%, rgba(29,78,216,0.06) 40%, transparent 65%)",
+            filter: "blur(60px)",
+          }}
+        />
+        <svg viewBox="0 0 300 300" className="relative w-40 h-40 opacity-30" aria-hidden="true">
+          <path
+            d="M150 5 Q152 148 295 150 Q152 152 150 295 Q148 152 5 150 Q148 148 150 5"
+            fill="white"
+          />
+        </svg>
+      </div>
+
+      <div className="relative z-40 flex items-center px-6 md:px-12 lg:px-20 py-24 md:py-24">
         <motion.div className="max-w-5xl mx-auto w-full" variants={childVariants}>
-          <div className="grid md:grid-cols-2 gap-x-16 gap-y-12 lg:gap-y-16">
+          <div className="flex flex-col md:grid md:grid-cols-2 gap-x-16 gap-y-16 md:gap-y-12 lg:gap-y-16">
             {features.map((feature, index) => (
               <motion.div
                 key={index}

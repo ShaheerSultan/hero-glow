@@ -18,27 +18,27 @@ export function Contact() {
   };
 
   const sectionVariants = {
-    hidden: { opacity: 0, y: 50 },
+    hidden: { opacity: 0, y: 10 },
     visible: {
       opacity: 1,
       y: 0,
-      transition: { duration: 0.8, ease: luxuryEase, staggerChildren: 0.2 },
+      transition: { duration: 1, ease: luxuryEase, staggerChildren: 0.15, delayChildren: 0.1 },
     },
   };
   const childVariants = {
-    hidden: { opacity: 0, y: 50 },
-    visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: luxuryEase } },
+    hidden: { opacity: 0, y: 10 },
+    visible: { opacity: 1, y: 0, transition: { duration: 1, ease: luxuryEase } },
   };
   const formContainerVariants = {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
-      transition: { staggerChildren: 0.15, delayChildren: 0.2 },
+      transition: { staggerChildren: 0.1, delayChildren: 0.2 },
     },
   };
   const inputVariants = {
-    hidden: { opacity: 0, y: 30 },
-    visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: luxuryEase } },
+    hidden: { opacity: 0, y: 10 },
+    visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: luxuryEase } },
   };
 
   const inputClass =
@@ -49,7 +49,7 @@ export function Contact() {
       className="relative min-h-screen flex flex-col bg-[#020817] overflow-hidden"
       initial="hidden"
       whileInView="visible"
-      viewport={{ once: true, margin: "-15% 0px -15% 0px" }}
+      viewport={{ once: true, amount: 0.2 }}
       variants={sectionVariants}
     >
       <div

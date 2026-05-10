@@ -103,8 +103,6 @@ export function Services() {
                 }}
                 whileHover={{ y: -8, transition: { duration: 0.4, ease: luxuryEase } }}
               >
-                <div className="pointer-events-none absolute -inset-6 opacity-0 group-hover:opacity-100 transition-opacity duration-700">
-                  <div className="absolute -top-24 left-1/2 -translate-x-1/2 w-[320px] h-[320px] bg-blue-600/20 blur-[100px]" />
                 <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none">
                   <div className="absolute -top-24 left-1/2 -translate-x-1/2 w-[320px] h-[320px] bg-blue-600/20 blur-[100px]" />
                 </div>

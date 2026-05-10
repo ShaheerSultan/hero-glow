@@ -108,7 +108,7 @@ export function Services() {
                 </div>
                 <div className="absolute inset-[1px] rounded-[31px] bg-gradient-to-b from-white/[0.05] to-transparent pointer-events-none" />
                 <div className="relative flex flex-col items-center">
-                  <div className="w-14 h-14 rounded-full bg-blue-500/10 border border-blue-500/30 flex items-center justify-center mb-6 transition-transform group-hover:scale-110 shadow-[0_0_30px_rgba(59,130,246,0.25)]">
+                  <div className="w-14 h-14 rounded-full bg-blue-500/10 border border-blue-500/30 flex items-center justify-center mb-6 transition-all duration-500 group-hover:scale-105 group-hover:bg-blue-500/20 shadow-[0_0_30px_rgba(59,130,246,0.25)] group-hover:shadow-[0_0_45px_rgba(59,130,246,0.45)]">
                     <Icon className="w-6 h-6 text-blue-400" />
                   </div>
                   <h3 className="font-serif text-2xl lg:text-3xl mb-4 text-white">{title}</h3>

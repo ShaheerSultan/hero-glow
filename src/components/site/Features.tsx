@@ -150,7 +150,7 @@ export function Features() {
 
                 <motion.div
                   className="relative flex-shrink-0 w-12 h-12 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center"
-                  whileHover={{ scale: 1.1, rotate: 5 }}
+                  whileHover={{ scale: 1.05 }}
                   transition={{ duration: 0.4, ease: luxuryEase }}
                 >
                   <feature.icon

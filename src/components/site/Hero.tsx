@@ -62,41 +62,47 @@ export function Hero() {
 
       <motion.div
         className="relative z-10 flex-1 flex items-center px-8 md:px-16"
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6 }}
+        variants={heroContainer}
+        initial="hidden"
+        animate="visible"
       >
         <div className="grid lg:grid-cols-2 gap-8 w-full max-w-7xl mx-auto">
           <div className="flex flex-col justify-center space-y-6">
             <h1 className="font-serif font-medium text-4xl md:text-5xl lg:text-6xl leading-[1.1] tracking-tight">
-              <span className="block text-white">De andre arbejder</span>
-              <span className="block text-white">for influencere.</span>
-              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-blue-300">
+              <motion.span className="block text-white" variants={heroItem}>De andre arbejder</motion.span>
+              <motion.span className="block text-white" variants={heroItem}>for influencere.</motion.span>
+              <motion.span
+                className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-blue-300"
+                variants={heroItem}
+              >
                 Vi arbejder for jer –
-              </span>
-              <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-blue-300">
+              </motion.span>
+              <motion.span
+                className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-blue-300"
+                variants={heroItem}
+              >
                 med fuld gennemsigtighed.
-              </span>
+              </motion.span>
             </h1>
 
-            <p className="text-white/50 text-sm">
+            <motion.p className="text-white/50 text-sm" variants={heroItem}>
               Bedre samarbejder. Bedre vilkår. Mindre besvær.
-            </p>
+            </motion.p>
 
-            <div className="pt-2">
+            <motion.div className="pt-2" variants={heroItem}>
               <a
                 href="#services"
-                className="group inline-flex items-center gap-3 px-8 py-4 border border-white/20 rounded-lg text-sm text-white/80 hover:border-blue-400/50 hover:text-blue-300 transition-all duration-300 backdrop-blur-sm"
+                className="group inline-flex items-center gap-3 px-8 py-4 border border-white/20 rounded-lg text-sm text-white/80 hover:border-blue-400/50 hover:text-blue-300 hover:bg-white/[0.03] transition-colors duration-500 backdrop-blur-sm"
               >
                 <span>Oplev hvordan influencer marketing burde fungere</span>
-                <span className="group-hover:translate-x-1 transition-transform duration-300">
+                <span className="group-hover:translate-x-1 transition-transform duration-500">
                   →
                 </span>
               </a>
-            </div>
+            </motion.div>
           </div>
 
-          <div className="flex items-center justify-end lg:pr-8">
+          <motion.div className="flex items-center justify-end lg:pr-8" variants={heroItem}>
             <div className="relative">
               <div
                 className="absolute inset-0 scale-[2.5]"
@@ -141,7 +147,7 @@ export function Hero() {
                 </svg>
               </motion.div>
             </div>
-          </div>
+          </motion.div>
         </div>
       </motion.div>
 

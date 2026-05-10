@@ -18,8 +18,26 @@ export function Hero() {
   };
 
   return (
-    <section className="relative min-h-screen flex flex-col overflow-hidden bg-[#020817]">
+    <section
+      className="relative min-h-screen flex flex-col overflow-hidden bg-[#020817]"
+      style={{
+        maskImage: "linear-gradient(to bottom, black 70%, transparent 100%)",
+        WebkitMaskImage: "linear-gradient(to bottom, black 70%, transparent 100%)",
+      }}
+    >
       <div className="absolute inset-0 bg-gradient-to-b from-[#0a1628]/60 via-[#0a1628]/30 to-[#020817]" />
+
+      <motion.div
+        className="absolute top-1/2 right-1/4 -translate-y-1/2 w-[600px] h-[600px] rounded-full pointer-events-none"
+        style={{
+          background:
+            "radial-gradient(circle, rgba(59,130,246,0.25) 0%, rgba(29,78,216,0.08) 40%, transparent 70%)",
+          filter: "blur(80px)",
+          willChange: "opacity",
+        }}
+        animate={{ opacity: [0.6, 1, 0.6] }}
+        transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
+      />
 
       <motion.div
         className="absolute top-1/4 right-1/4 w-[800px] h-[800px] rounded-full opacity-30"

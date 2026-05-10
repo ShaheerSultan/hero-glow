@@ -68,7 +68,7 @@ export function Hero() {
       >
         <div className="grid lg:grid-cols-2 gap-8 w-full max-w-7xl mx-auto">
           <div className="flex flex-col justify-center space-y-6">
-            <h1 className="font-serif font-medium text-4xl md:text-5xl lg:text-6xl leading-[1.1] tracking-tight">
+            <h1 className="font-serif font-medium text-3xl sm:text-4xl md:text-5xl lg:text-6xl leading-relaxed md:leading-[1.1] tracking-tight">
               <motion.span className="block text-white" variants={heroItem}>De andre arbejder</motion.span>
               <motion.span className="block text-white" variants={heroItem}>for influencere.</motion.span>
               <motion.span

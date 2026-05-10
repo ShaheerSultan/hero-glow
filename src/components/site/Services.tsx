@@ -6,11 +6,14 @@ const luxuryEase = [0.22, 1, 0.36, 1] as const;
 export function Services() {
   const sectionVariants = {
     hidden: { opacity: 0 },
-    visible: { opacity: 1, transition: { staggerChildren: 0.2 } },
+    visible: {
+      opacity: 1,
+      transition: { staggerChildren: 0.15, delayChildren: 0.1 },
+    },
   };
   const childVariants = {
-    hidden: { opacity: 0, y: 40 },
-    visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: luxuryEase } },
+    hidden: { opacity: 0, y: 10 },
+    visible: { opacity: 1, y: 0, transition: { duration: 1, ease: luxuryEase } },
   };
 
   return (
@@ -23,7 +26,7 @@ export function Services() {
       }}
       initial="hidden"
       whileInView="visible"
-      viewport={{ once: true, margin: "-15% 0px -15% 0px" }}
+      viewport={{ once: true, amount: 0.2 }}
       variants={sectionVariants}
     >
       <div className="absolute inset-0 bg-[#020817]" />

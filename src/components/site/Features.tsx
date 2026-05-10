@@ -28,16 +28,15 @@ const features = [
 
 export function Features() {
   const sectionVariants = {
-    hidden: { opacity: 0, y: 50 },
+    hidden: { opacity: 0 },
     visible: {
       opacity: 1,
-      y: 0,
-      transition: { duration: 0.8, ease: luxuryEase, staggerChildren: 0.2 },
+      transition: { duration: 1, ease: luxuryEase, staggerChildren: 0.15, delayChildren: 0.1 },
     },
   };
   const childVariants = {
-    hidden: { opacity: 0, y: 50 },
-    visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: luxuryEase } },
+    hidden: { opacity: 0, y: 10 },
+    visible: { opacity: 1, y: 0, transition: { duration: 1, ease: luxuryEase } },
   };
 
   return (
@@ -49,7 +48,7 @@ export function Features() {
       }}
       initial="hidden"
       whileInView="visible"
-      viewport={{ once: true, margin: "-15% 0px -15% 0px" }}
+      viewport={{ once: true, amount: 0.2 }}
       variants={sectionVariants}
     >
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(29,78,216,0.07)_0%,transparent_58%)]" />

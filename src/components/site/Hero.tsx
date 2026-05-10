@@ -1,6 +1,17 @@
 import { ChevronDown } from "lucide-react";
 import { motion } from "framer-motion";
 
+const luxuryEase = [0.22, 1, 0.36, 1] as const;
+
+const heroContainer = {
+  hidden: { opacity: 1 },
+  visible: { opacity: 1, transition: { staggerChildren: 0.15, delayChildren: 0.1 } },
+};
+const heroItem = {
+  hidden: { opacity: 0, y: 20 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.9, ease: luxuryEase } },
+};
+
 export function Hero() {
   return (
     <section

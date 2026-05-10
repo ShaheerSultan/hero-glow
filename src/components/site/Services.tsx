@@ -97,8 +97,14 @@ export function Services() {
               <motion.div
                 key={title}
                 className="group relative overflow-hidden rounded-[32px] border border-white/10 bg-white/[0.03] backdrop-blur-2xl p-8 lg:p-10 text-center transition-all duration-700 hover:border-white/30 hover:shadow-[inset_0_0_80px_rgba(29,78,216,0.18),0_0_60px_rgba(29,78,216,0.10)]"
+                variants={{
+                  hidden: { opacity: 0, y: 40 },
+                  visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: luxuryEase } },
+                }}
                 whileHover={{ y: -8, transition: { duration: 0.4, ease: luxuryEase } }}
               >
+                <div className="pointer-events-none absolute -inset-6 opacity-0 group-hover:opacity-100 transition-opacity duration-700">
+                  <div className="absolute -top-24 left-1/2 -translate-x-1/2 w-[320px] h-[320px] bg-blue-600/20 blur-[100px]" />
                 <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none">
                   <div className="absolute -top-24 left-1/2 -translate-x-1/2 w-[320px] h-[320px] bg-blue-600/20 blur-[100px]" />
                 </div>

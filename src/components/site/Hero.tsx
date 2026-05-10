@@ -111,7 +111,7 @@ export function Hero() {
 
       <motion.div
         className="relative z-10 flex-1 flex items-center px-8 md:px-16"
-        style={{ opacity: contentOpacity, y: contentY }}
+        
       >
         <div className="grid lg:grid-cols-2 gap-8 w-full max-w-7xl mx-auto">
           <div className="flex flex-col justify-center space-y-6">

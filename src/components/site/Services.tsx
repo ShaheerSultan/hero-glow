@@ -77,7 +77,10 @@ export function Services() {
 
           <motion.div
             className="grid md:grid-cols-2 gap-6 lg:gap-8"
-            variants={childVariants}
+            variants={{
+              hidden: {},
+              visible: { transition: { staggerChildren: 0.1, delayChildren: 0.1 } },
+            }}
           >
             {[
               {

@@ -43,12 +43,31 @@ export function Features() {
   return (
     <motion.section
       className="relative min-h-screen flex flex-col justify-center bg-[#020817] overflow-hidden"
+      style={{
+        maskImage: "linear-gradient(to bottom, black 75%, transparent 100%)",
+        WebkitMaskImage: "linear-gradient(to bottom, black 75%, transparent 100%)",
+      }}
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, margin: "-15% 0px -15% 0px" }}
       variants={sectionVariants}
     >
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(29,78,216,0.07)_0%,transparent_58%)]" />
+      <div
+        className="pointer-events-none absolute inset-0"
+        style={{
+          background:
+            "radial-gradient(ellipse 40% 40% at 70% 40%, rgba(59,130,246,0.12) 0%, transparent 60%)",
+        }}
+      />
+      <div
+        className="pointer-events-none absolute inset-0 opacity-40"
+        style={{
+          backgroundImage:
+            "radial-gradient(circle, rgba(255,255,255,0.35) 1px, transparent 1px)",
+          backgroundSize: "120px 80px",
+        }}
+      />
 
       <div className="pointer-events-none absolute left-1/2 top-1/2 z-20 -translate-x-1/2 -translate-y-1/2">
         <div

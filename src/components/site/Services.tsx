@@ -16,14 +16,42 @@ export function Services() {
   return (
     <motion.section
       id="services"
-      className="relative min-h-screen flex flex-col bg-[#020817] -mt-px"
+      className="relative min-h-screen flex flex-col bg-[#020817] -mt-px overflow-hidden"
+      style={{
+        maskImage: "linear-gradient(to bottom, black 75%, transparent 100%)",
+        WebkitMaskImage: "linear-gradient(to bottom, black 75%, transparent 100%)",
+      }}
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, margin: "-15% 0px -15% 0px" }}
       variants={sectionVariants}
     >
+      <div className="absolute inset-0 bg-[#020817]" />
+      <div
+        className="absolute inset-0"
+        style={{
+          background:
+            "radial-gradient(ellipse 80% 60% at 65% 50%, rgba(29,78,216,0.18) 0%, transparent 65%)",
+        }}
+      />
+      <div
+        className="absolute inset-0"
+        style={{
+          background:
+            "radial-gradient(ellipse 40% 40% at 70% 40%, rgba(59,130,246,0.12) 0%, transparent 60%)",
+        }}
+      />
+      <div
+        className="absolute inset-0 opacity-40"
+        style={{
+          backgroundImage:
+            "radial-gradient(circle, rgba(255,255,255,0.35) 1px, transparent 1px)",
+          backgroundSize: "120px 80px",
+        }}
+      />
+
       <motion.header
-        className="flex items-center justify-between px-6 md:px-12 py-6"
+        className="relative z-10 flex items-center justify-between px-6 md:px-12 py-6"
         variants={childVariants}
       >
         <div className="flex items-center gap-2">
@@ -38,7 +66,7 @@ export function Services() {
         <span className="text-sm text-white/50">02</span>
       </motion.header>
 
-      <div className="flex-1 flex flex-col justify-center px-6 md:px-12 py-16">
+      <div className="relative z-10 flex-1 flex flex-col justify-center px-6 md:px-12 py-16">
         <div className="max-w-6xl mx-auto w-full">
           <motion.h2
             className="font-serif font-medium text-4xl md:text-5xl lg:text-7xl text-center mb-16 tracking-tight text-white"

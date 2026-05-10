@@ -3,7 +3,13 @@ import { motion } from "framer-motion";
 
 export function Hero() {
   return (
-    <section className="relative min-h-screen flex flex-col overflow-hidden bg-[#020817]">
+    <section
+      className="relative min-h-screen flex flex-col overflow-hidden bg-[#020817]"
+      style={{
+        maskImage: "linear-gradient(to bottom, black 75%, transparent 100%)",
+        WebkitMaskImage: "linear-gradient(to bottom, black 75%, transparent 100%)",
+      }}
+    >
       <div className="absolute inset-0 bg-[#020817]" />
       <div
         className="absolute inset-0"
